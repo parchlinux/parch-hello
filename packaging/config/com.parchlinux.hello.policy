@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Parch GNU/Linux -->
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+  "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>Parch GNU/Linux</vendor>
+  <vendor_url>https://parch-hello.parchlinux.com</vendor_url>
+
+  <action id="com.parchlinux.hello.clear-duress">
+    <description>Clear a Parch Hello duress lockout</description>
+    <description xml:lang="cs">Zrušit uzamčení Parch Hello po signálu nátlaku</description>
+    <description xml:lang="de">Parch Hello-Nötigungssperre aufheben</description>
+    <description xml:lang="es">Quitar el bloqueo por coacción de Parch Hello</description>
+    <description xml:lang="fr">Lever le verrouillage sous contrainte de Parch Hello</description>
+    <description xml:lang="id">Hapus penguncian Parch Hello akibat paksaan</description>
+    <description xml:lang="it">Rimuovi il blocco per coercizione di Parch Hello</description>
+    <description xml:lang="ja">Parch Hello の強要時ロックアウトを解除</description>
+    <description xml:lang="ko">Parch Hello 강압 잠금 해제</description>
+    <description xml:lang="pl">Usuń blokadę Parch Hello po sygnale przymusu</description>
+    <description xml:lang="pt_BR">Remover o bloqueio por coação do Parch Hello</description>
+    <description xml:lang="ru">Снять блокировку Parch Hello после сигнала принуждения</description>
+    <description xml:lang="tr">Parch Hello zorlama kilidini kaldır</description>
+    <description xml:lang="vi">Gỡ khóa Parch Hello do bị ép buộc</description>
+    <description xml:lang="zh_CN">解除 Parch Hello 胁迫锁定</description>
+    <description xml:lang="zh_TW">解除 Parch Hello 脅迫鎖定</description>
+    <message>Authentication is required to re-enable face authentication after a duress signal.</message>
+    <message xml:lang="cs">Pro opětovné povolení ověření obličejem po signálu nátlaku je vyžadováno ověření.</message>
+    <message xml:lang="de">Zum erneuten Aktivieren der Gesichtsauthentifizierung nach einem Nötigungssignal ist eine Authentifizierung erforderlich.</message>
+    <message xml:lang="es">Se requiere autenticación para volver a activar la autenticación facial después de una señal de coacción.</message>
+    <message xml:lang="fr">Une authentification est requise pour réactiver l’authentification faciale après un signal de contrainte.</message>
+    <message xml:lang="id">Autentikasi diperlukan untuk mengaktifkan kembali autentikasi wajah setelah sinyal paksaan.</message>
+    <message xml:lang="it">È richiesta l’autenticazione per riattivare l’autenticazione facciale dopo un segnale di coercizione.</message>
+    <message xml:lang="ja">強要の合図の後に顔認証を再び有効にするには、認証が必要です。</message>
+    <message xml:lang="ko">강압 신호 후 얼굴 인증을 다시 사용하려면 인증이 필요합니다.</message>
+    <message xml:lang="pl">Wymagane jest uwierzytelnienie, aby ponownie włączyć uwierzytelnianie twarzą po sygnale przymusu.</message>
+    <message xml:lang="pt_BR">É necessária autenticação para reativar a autenticação facial após um sinal de coação.</message>
+    <message xml:lang="ru">Чтобы снова включить аутентификацию по лицу после сигнала принуждения, требуется аутентификация.</message>
+    <message xml:lang="tr">Zorlama işaretinden sonra yüz kimlik doğrulamasını yeniden etkinleştirmek için kimlik doğrulaması gereklidir.</message>
+    <message xml:lang="vi">Cần xác thực để bật lại xác thực khuôn mặt sau tín hiệu bị ép buộc.</message>
+    <message xml:lang="zh_CN">在胁迫信号之后重新启用人脸认证需要身份验证。</message>
+    <message xml:lang="zh_TW">在脅迫訊號之後重新啟用臉部驗證需要驗證。</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+  </action>
+
+  <action id="com.parchlinux.hello.manage-faces">
+    <description>Manage face enrollments for Parch Hello</description>
+    <description xml:lang="cs">Spravovat obličeje zaregistrované v Parch Hello</description>
+    <description xml:lang="de">Gesichtsregistrierungen für Parch Hello verwalten</description>
+    <description xml:lang="es">Gestionar los rostros registrados en Parch Hello</description>
+    <description xml:lang="fr">Gérer les visages enregistrés dans Parch Hello</description>
+    <description xml:lang="id">Kelola wajah yang terdaftar di Parch Hello</description>
+    <description xml:lang="it">Gestisci i volti registrati in Parch Hello</description>
+    <description xml:lang="ja">Parch Hello の顔登録を管理</description>
+    <description xml:lang="ko">Parch Hello 얼굴 등록 관리</description>
+    <description xml:lang="pl">Zarządzaj twarzami zarejestrowanymi w Parch Hello</description>
+    <description xml:lang="pt_BR">Gerenciar os rostos registrados no Parch Hello</description>
+    <description xml:lang="ru">Управление лицами, зарегистрированными в Parch Hello</description>
+    <description xml:lang="tr">Parch Hello’e kayıtlı yüzleri yönet</description>
+    <description xml:lang="vi">Quản lý các khuôn mặt đã đăng ký trong Parch Hello</description>
+    <description xml:lang="zh_CN">管理 Parch Hello 的人脸录入</description>
+    <description xml:lang="zh_TW">管理 Parch Hello 的臉部註冊</description>
+    <message>Authentication is required to manage Parch Hello face enrollments.</message>
+    <message xml:lang="cs">Pro správu obličejů zaregistrovaných v Parch Hello je vyžadováno ověření.</message>
+    <message xml:lang="de">Zum Verwalten der Parch Hello-Gesichtsregistrierungen ist eine Authentifizierung erforderlich.</message>
+    <message xml:lang="es">Se requiere autenticación para gestionar los rostros registrados en Parch Hello.</message>
+    <message xml:lang="fr">Une authentification est requise pour gérer les visages enregistrés dans Parch Hello.</message>
+    <message xml:lang="id">Autentikasi diperlukan untuk mengelola wajah yang terdaftar di Parch Hello.</message>
+    <message xml:lang="it">È richiesta l’autenticazione per gestire i volti registrati in Parch Hello.</message>
+    <message xml:lang="ja">Parch Hello の顔登録を管理するには、認証が必要です。</message>
+    <message xml:lang="ko">Parch Hello 얼굴 등록을 관리하려면 인증이 필요합니다.</message>
+    <message xml:lang="pl">Wymagane jest uwierzytelnienie, aby zarządzać twarzami zarejestrowanymi w Parch Hello.</message>
+    <message xml:lang="pt_BR">É necessária autenticação para gerenciar os rostos registrados no Parch Hello.</message>
+    <message xml:lang="ru">Для управления лицами, зарегистрированными в Parch Hello, требуется аутентификация.</message>
+    <message xml:lang="tr">Parch Hello’e kayıtlı yüzleri yönetmek için kimlik doğrulaması gereklidir.</message>
+    <message xml:lang="vi">Cần xác thực để quản lý các khuôn mặt đã đăng ký trong Parch Hello.</message>
+    <message xml:lang="zh_CN">管理 Parch Hello 的人脸录入需要身份验证。</message>
+    <message xml:lang="zh_TW">管理 Parch Hello 的臉部註冊需要驗證。</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+  </action>
+
+  <action id="com.parchlinux.hello.manage-config">
+    <description>Manage daemon configuration for Parch Hello</description>
+    <description xml:lang="cs">Spravovat konfiguraci služby Parch Hello</description>
+    <description xml:lang="de">Daemon-Konfiguration für Parch Hello verwalten</description>
+    <description xml:lang="es">Gestionar la configuración del servicio de Parch Hello</description>
+    <description xml:lang="fr">Gérer la configuration du service Parch Hello</description>
+    <description xml:lang="id">Kelola konfigurasi layanan Parch Hello</description>
+    <description xml:lang="it">Gestisci la configurazione del servizio Parch Hello</description>
+    <description xml:lang="ja">Parch Hello デーモンの設定を管理</description>
+    <description xml:lang="ko">Parch Hello 데몬 설정 관리</description>
+    <description xml:lang="pl">Zarządzaj konfiguracją usługi Parch Hello</description>
+    <description xml:lang="pt_BR">Gerenciar a configuração do serviço do Parch Hello</description>
+    <description xml:lang="ru">Управление конфигурацией службы Parch Hello</description>
+    <description xml:lang="tr">Parch Hello hizmetinin yapılandırmasını yönet</description>
+    <description xml:lang="vi">Quản lý cấu hình dịch vụ Parch Hello</description>
+    <description xml:lang="zh_CN">管理 Parch Hello 的守护进程配置</description>
+    <description xml:lang="zh_TW">管理 Parch Hello 的服務設定</description>
+    <message>Authentication is required to change Parch Hello daemon configuration.</message>
+    <message xml:lang="cs">Pro změnu konfigurace služby Parch Hello je vyžadováno ověření.</message>
+    <message xml:lang="de">Zum Ändern der Konfiguration des Parch Hello-Daemons ist eine Authentifizierung erforderlich.</message>
+    <message xml:lang="es">Se requiere autenticación para cambiar la configuración del servicio de Parch Hello.</message>
+    <message xml:lang="fr">Une authentification est requise pour modifier la configuration du service Parch Hello.</message>
+    <message xml:lang="id">Autentikasi diperlukan untuk mengubah konfigurasi layanan Parch Hello.</message>
+    <message xml:lang="it">È richiesta l’autenticazione per modificare la configurazione del servizio Parch Hello.</message>
+    <message xml:lang="ja">Parch Hello デーモンの設定を変更するには、認証が必要です。</message>
+    <message xml:lang="ko">Parch Hello 데몬 설정을 변경하려면 인증이 필요합니다.</message>
+    <message xml:lang="pl">Wymagane jest uwierzytelnienie, aby zmienić konfigurację usługi Parch Hello.</message>
+    <message xml:lang="pt_BR">É necessária autenticação para alterar a configuração do serviço do Parch Hello.</message>
+    <message xml:lang="ru">Для изменения конфигурации службы Parch Hello требуется аутентификация.</message>
+    <message xml:lang="tr">Parch Hello hizmetinin yapılandırmasını değiştirmek için kimlik doğrulaması gereklidir.</message>
+    <message xml:lang="vi">Cần xác thực để thay đổi cấu hình dịch vụ Parch Hello.</message>
+    <message xml:lang="zh_CN">更改 Parch Hello 守护进程配置需要身份验证。</message>
+    <message xml:lang="zh_TW">變更 Parch Hello 的服務設定需要驗證。</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+  </action>
+
+  <action id="com.parchlinux.hello.manage-gdm-profile">
+    <description>Manage GDM login authentication for Parch Hello</description>
+    <description xml:lang="cs">Spravovat ověřování Parch Hello při přihlášení přes GDM</description>
+    <description xml:lang="de">GDM-Anmeldeauthentifizierung für Parch Hello verwalten</description>
+    <description xml:lang="es">Gestionar la autenticación de inicio de sesión de GDM para Parch Hello</description>
+    <description xml:lang="fr">Gérer l’authentification de connexion GDM pour Parch Hello</description>
+    <description xml:lang="id">Kelola autentikasi login GDM untuk Parch Hello</description>
+    <description xml:lang="it">Gestisci l’autenticazione di accesso GDM per Parch Hello</description>
+    <description xml:lang="ja">Parch Hello の GDM ログイン認証を管理</description>
+    <description xml:lang="ko">Parch Hello의 GDM 로그인 인증 관리</description>
+    <description xml:lang="pl">Zarządzaj uwierzytelnianiem Parch Hello przy logowaniu GDM</description>
+    <description xml:lang="pt_BR">Gerenciar a autenticação de login do GDM para o Parch Hello</description>
+    <description xml:lang="ru">Управление аутентификацией Parch Hello при входе через GDM</description>
+    <description xml:lang="tr">Parch Hello için GDM oturum açma kimlik doğrulamasını yönet</description>
+    <description xml:lang="vi">Quản lý xác thực đăng nhập GDM cho Parch Hello</description>
+    <description xml:lang="zh_CN">管理 Parch Hello 的 GDM 登录认证</description>
+    <description xml:lang="zh_TW">管理 Parch Hello 的 GDM 登入驗證</description>
+    <message>Authentication is required to change Parch Hello face authentication at the GDM login screen.</message>
+    <message xml:lang="cs">Pro změnu ověřování obličejem Parch Hello na přihlašovací obrazovce GDM je vyžadováno ověření.</message>
+    <message xml:lang="de">Zum Ändern der Parch Hello-Gesichtsauthentifizierung auf dem GDM-Anmeldebildschirm ist eine Authentifizierung erforderlich.</message>
+    <message xml:lang="es">Se requiere autenticación para cambiar la autenticación facial de Parch Hello en la pantalla de inicio de sesión de GDM.</message>
+    <message xml:lang="fr">Une authentification est requise pour modifier l’authentification faciale de Parch Hello sur l’écran de connexion GDM.</message>
+    <message xml:lang="id">Autentikasi diperlukan untuk mengubah autentikasi wajah Parch Hello di layar login GDM.</message>
+    <message xml:lang="it">È richiesta l’autenticazione per modificare l’autenticazione facciale di Parch Hello nella schermata di accesso GDM.</message>
+    <message xml:lang="ja">GDM ログイン画面での Parch Hello の顔認証を変更するには、認証が必要です。</message>
+    <message xml:lang="ko">GDM 로그인 화면에서 Parch Hello 얼굴 인증을 변경하려면 인증이 필요합니다.</message>
+    <message xml:lang="pl">Wymagane jest uwierzytelnienie, aby zmienić uwierzytelnianie twarzą Parch Hello na ekranie logowania GDM.</message>
+    <message xml:lang="pt_BR">É necessária autenticação para alterar a autenticação facial do Parch Hello na tela de login do GDM.</message>
+    <message xml:lang="ru">Для изменения аутентификации Parch Hello по лицу на экране входа GDM требуется аутентификация.</message>
+    <message xml:lang="tr">GDM oturum açma ekranında Parch Hello yüz kimlik doğrulamasını değiştirmek için kimlik doğrulaması gereklidir.</message>
+    <message xml:lang="vi">Cần xác thực để thay đổi xác thực khuôn mặt của Parch Hello trên màn hình đăng nhập GDM.</message>
+    <message xml:lang="zh_CN">更改 GDM 登录界面的 Parch Hello 人脸认证需要身份验证。</message>
+    <message xml:lang="zh_TW">變更 GDM 登入畫面的 Parch Hello 臉部驗證需要驗證。</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+  </action>
+</policyconfig>

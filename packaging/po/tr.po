@@ -1,0 +1,49 @@
+# SPDX-FileCopyrightText: 2026 Parch GNU/Linux
+# SPDX-License-Identifier: AGPL-3.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: parch-hello\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Clear a Parch Hello duress lockout"
+msgstr "Parch Hello zorlama kilidini kaldır"
+
+msgid "Authentication is required to re-enable face authentication after a duress signal."
+msgstr "Zorlama işaretinden sonra yüz kimlik doğrulamasını yeniden etkinleştirmek için kimlik doğrulaması gereklidir."
+
+msgid "Manage face enrollments for Parch Hello"
+msgstr "Parch Hello’e kayıtlı yüzleri yönet"
+
+msgid "Authentication is required to manage Parch Hello face enrollments."
+msgstr "Parch Hello’e kayıtlı yüzleri yönetmek için kimlik doğrulaması gereklidir."
+
+msgid "Manage daemon configuration for Parch Hello"
+msgstr "Parch Hello hizmetinin yapılandırmasını yönet"
+
+msgid "Authentication is required to change Parch Hello daemon configuration."
+msgstr "Parch Hello hizmetinin yapılandırmasını değiştirmek için kimlik doğrulaması gereklidir."
+
+msgid "Manage GDM login authentication for Parch Hello"
+msgstr "Parch Hello için GDM oturum açma kimlik doğrulamasını yönet"
+
+msgid "Authentication is required to change Parch Hello face authentication at the GDM login screen."
+msgstr "GDM oturum açma ekranında Parch Hello yüz kimlik doğrulamasını değiştirmek için kimlik doğrulaması gereklidir."
+
+msgid "Enroll faces and configure facial authentication"
+msgstr "Yüz kaydedin ve yüz kimlik doğrulamasını yapılandırın"
+
+msgid "face;auth;login;biometric;"
+msgstr "yüz;kilit açma;kimlik doğrulama;oturum açma;biyometrik;"
+
+msgid "Enroll and manage faces, test face authentication, and adjust every Parch Hello setting."
+msgstr "Yüzleri kaydedin ve yönetin, yüz kimlik doğrulamasını sınayın ve tüm Parch Hello ayarlarını düzenleyin."
+
+msgid "Facial authentication"
+msgstr "Yüz kimlik doğrulaması"
+
+msgid "Parch Hello Settings"
+msgstr "Parch Hello Ayarları"

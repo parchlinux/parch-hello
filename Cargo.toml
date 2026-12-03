@@ -1,0 +1,81 @@
+# SPDX-FileCopyrightText: 2026 Parch GNU/Linux
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+[workspace]
+members = [
+    "crates/parch-hellod",
+    "crates/parch-hello-cli",
+    "crates/parch-hello-core",
+    "crates/parch-hello-gui",
+    "crates/parch-hello-security",
+    "crates/parch-hello-vision",
+    "crates/pam-parch-hello",
+]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+categories = ["authentication"]
+homepage = "https://parchlinux.com"
+keywords = ["authentication", "biometrics", "face-recognition", "linux", "pam"]
+license = "AGPL-3.0-or-later"
+publish = false
+readme = "README.md"
+repository = "https://github.com/parchlinux/parch-hello"
+
+[workspace.dependencies]
+parch-hello-core = { path = "crates/parch-hello-core" }
+parch-hello-security = { path = "crates/parch-hello-security" }
+parch-hello-vision = { path = "crates/parch-hello-vision", default-features = false }
+
+aes-gcm = "0.11.1"
+anyhow = "1.0.105"
+clap = "4.6.10"
+clap_complete = "4.6.12"
+console = "0.16.6"
+crossterm = "0.29"
+dialoguer = "0.12"
+futures = "0.3.34"
+getrandom = "0.4.3"
+glib = "0.22.11"
+gstreamer = "0.25.4"
+gstreamer-app = "0.25.2"
+gstreamer-video = "0.25.4"
+gtk4 = "0.11.5"
+image = { version = "0.25.10", default-features = false }
+libadwaita = "0.9.2"
+libc = "0.2.191"
+nalgebra = "0.35.0"
+ndarray = "0.17.2"
+opencv = { version = "0.102.0", default-features = false }
+ort = { version = "2.0.0-rc.15", default-features = false, features = [
+    "std",
+    "ndarray",
+    "tracing",
+    "load-dynamic",
+    "openvino",
+    "vitis",
+    "api-21",
+] }
+pangocairo = "0.22.9"
+parking_lot = "0.13.0"
+ratatui = "0.30.2"
+serde = "1.0.229"
+serde_plain = "1.0.2"
+sha2 = "0.11.2"
+strum = "0.28"
+strum_macros = "0.28"
+tokio = "1.54.0"
+toml_edit = "0.25.21"
+tracing = "0.1.44"
+tracing-subscriber = "0.3.23"
+tss-esapi = "7.7.0"
+ureq = "3.5.2"
+uuid = "1.29.3"
+zbus = "6.6.0"
+zeroize = "1.9.2"
+zip = "9.9.0"
+
+[profile.release]
+strip = "symbols"

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Parch GNU/Linux -->
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+
+<schemalist>
+  <schema id="org.gnome.shell.extensions.parch-hello" path="/org/gnome/shell/extensions/parch-hello/">
+    <key name="enable-face-authentication" type="b">
+      <default>false</default>
+      <summary>Enable face authentication</summary>
+      <description>
+        Controls whether face authentication is attempted by the Parch Hello GNOME
+        extension for the current dconf profile.
+      </description>
+    </key>
+
+    <key name="max-face-tries" type="i">
+      <default>3</default>
+      <range min="2" max="20"/>
+      <summary>Maximum face authentication attempts</summary>
+      <description>
+        Number of failed face attempts before face auth is stopped for the
+        current authentication cycle.
+      </description>
+    </key>
+
+    <key name="face-retry-mode" type="s">
+      <choices>
+        <choice value="disabled"/>
+        <choice value="fixed"/>
+        <choice value="infinite"/>
+      </choices>
+      <default>'fixed'</default>
+      <summary>Face retry mode</summary>
+      <description>
+        Whether face authentication retries are disabled, limited to a fixed number, or infinite.
+      </description>
+    </key>
+  </schema>
+</schemalist>

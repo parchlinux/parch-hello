@@ -1,0 +1,49 @@
+# SPDX-FileCopyrightText: 2026 Parch GNU/Linux
+# SPDX-License-Identifier: AGPL-3.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: parch-hello\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Clear a Parch Hello duress lockout"
+msgstr "解除 Parch Hello 脅迫鎖定"
+
+msgid "Authentication is required to re-enable face authentication after a duress signal."
+msgstr "在脅迫訊號之後重新啟用臉部驗證需要驗證。"
+
+msgid "Manage face enrollments for Parch Hello"
+msgstr "管理 Parch Hello 的臉部註冊"
+
+msgid "Authentication is required to manage Parch Hello face enrollments."
+msgstr "管理 Parch Hello 的臉部註冊需要驗證。"
+
+msgid "Manage daemon configuration for Parch Hello"
+msgstr "管理 Parch Hello 的服務設定"
+
+msgid "Authentication is required to change Parch Hello daemon configuration."
+msgstr "變更 Parch Hello 的服務設定需要驗證。"
+
+msgid "Manage GDM login authentication for Parch Hello"
+msgstr "管理 Parch Hello 的 GDM 登入驗證"
+
+msgid "Authentication is required to change Parch Hello face authentication at the GDM login screen."
+msgstr "變更 GDM 登入畫面的 Parch Hello 臉部驗證需要驗證。"
+
+msgid "Enroll faces and configure facial authentication"
+msgstr "註冊臉部並設定臉部驗證"
+
+msgid "face;auth;login;biometric;"
+msgstr "臉部;人臉;解鎖;驗證;登入;生物辨識;"
+
+msgid "Enroll and manage faces, test face authentication, and adjust every Parch Hello setting."
+msgstr "註冊與管理臉部、測試臉部驗證，並調整所有 Parch Hello 設定。"
+
+msgid "Facial authentication"
+msgstr "臉部驗證"
+
+msgid "Parch Hello Settings"
+msgstr "Parch Hello 設定"

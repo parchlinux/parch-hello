@@ -1,0 +1,22 @@
+{
+    "name": "Parch Hello",
+    "description": "GNOME Shell extension for Parch Hello",
+    "uuid": "parch-hello@parchlinux.com",
+    "shell-version": [
+        "51",
+        "50",
+        "49",
+        "48",
+        "47",
+        "46",
+        "45"
+    ],
+    "session-modes": [
+        "user",
+        "unlock-dialog",
+        "gdm"
+    ],
+    "gettext-domain": "parch-hello@parchlinux.com",
+    "settings-schema": "org.gnome.shell.extensions.parch-hello",
+    "url": "https://parch-hello.parchlinux.com"
+}

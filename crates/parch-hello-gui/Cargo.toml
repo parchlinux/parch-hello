@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: 2026 Parch GNU/Linux
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+[package]
+name = "parch-hello-gui"
+version.workspace = true
+edition.workspace = true
+description = "GTK4/Libadwaita settings and enrollment application for Parch Hello"
+categories.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+license.workspace = true
+publish.workspace = true
+readme.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "parch-hello-gui"
+path = "src/main.rs"
+
+[dependencies]
+parch-hello-core.workspace = true
+gtk4 = { workspace = true, features = ["gnome_46"] }
+libadwaita = { workspace = true, features = ["v1_4"] }
+tracing.workspace = true
+tracing-subscriber = { workspace = true, features = ["env-filter"] }

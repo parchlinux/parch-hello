@@ -1,0 +1,49 @@
+# SPDX-FileCopyrightText: 2026 Parch GNU/Linux
+# SPDX-License-Identifier: AGPL-3.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: parch-hello\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Clear a Parch Hello duress lockout"
+msgstr "Parch Hello-Nötigungssperre aufheben"
+
+msgid "Authentication is required to re-enable face authentication after a duress signal."
+msgstr "Zum erneuten Aktivieren der Gesichtsauthentifizierung nach einem Nötigungssignal ist eine Authentifizierung erforderlich."
+
+msgid "Manage face enrollments for Parch Hello"
+msgstr "Gesichtsregistrierungen für Parch Hello verwalten"
+
+msgid "Authentication is required to manage Parch Hello face enrollments."
+msgstr "Zum Verwalten der Parch Hello-Gesichtsregistrierungen ist eine Authentifizierung erforderlich."
+
+msgid "Manage daemon configuration for Parch Hello"
+msgstr "Daemon-Konfiguration für Parch Hello verwalten"
+
+msgid "Authentication is required to change Parch Hello daemon configuration."
+msgstr "Zum Ändern der Konfiguration des Parch Hello-Daemons ist eine Authentifizierung erforderlich."
+
+msgid "Manage GDM login authentication for Parch Hello"
+msgstr "GDM-Anmeldeauthentifizierung für Parch Hello verwalten"
+
+msgid "Authentication is required to change Parch Hello face authentication at the GDM login screen."
+msgstr "Zum Ändern der Parch Hello-Gesichtsauthentifizierung auf dem GDM-Anmeldebildschirm ist eine Authentifizierung erforderlich."
+
+msgid "Enroll faces and configure facial authentication"
+msgstr "Gesichter registrieren und Gesichtsauthentifizierung einrichten"
+
+msgid "face;auth;login;biometric;"
+msgstr "Gesicht;Gesichtserkennung;Entsperrung;Authentifizierung;Anmeldung;biometrisch;"
+
+msgid "Enroll and manage faces, test face authentication, and adjust every Parch Hello setting."
+msgstr "Gesichter registrieren und verwalten, die Gesichtsauthentifizierung testen und alle Einstellungen von Parch Hello anpassen."
+
+msgid "Facial authentication"
+msgstr "Gesichtsauthentifizierung"
+
+msgid "Parch Hello Settings"
+msgstr "Parch Hello-Einstellungen"

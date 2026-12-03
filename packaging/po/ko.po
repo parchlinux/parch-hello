@@ -1,0 +1,49 @@
+# SPDX-FileCopyrightText: 2026 Parch GNU/Linux
+# SPDX-License-Identifier: AGPL-3.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: parch-hello\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Clear a Parch Hello duress lockout"
+msgstr "Parch Hello 강압 잠금 해제"
+
+msgid "Authentication is required to re-enable face authentication after a duress signal."
+msgstr "강압 신호 후 얼굴 인증을 다시 사용하려면 인증이 필요합니다."
+
+msgid "Manage face enrollments for Parch Hello"
+msgstr "Parch Hello 얼굴 등록 관리"
+
+msgid "Authentication is required to manage Parch Hello face enrollments."
+msgstr "Parch Hello 얼굴 등록을 관리하려면 인증이 필요합니다."
+
+msgid "Manage daemon configuration for Parch Hello"
+msgstr "Parch Hello 데몬 설정 관리"
+
+msgid "Authentication is required to change Parch Hello daemon configuration."
+msgstr "Parch Hello 데몬 설정을 변경하려면 인증이 필요합니다."
+
+msgid "Manage GDM login authentication for Parch Hello"
+msgstr "Parch Hello의 GDM 로그인 인증 관리"
+
+msgid "Authentication is required to change Parch Hello face authentication at the GDM login screen."
+msgstr "GDM 로그인 화면에서 Parch Hello 얼굴 인증을 변경하려면 인증이 필요합니다."
+
+msgid "Enroll faces and configure facial authentication"
+msgstr "얼굴을 등록하고 얼굴 인증을 설정합니다"
+
+msgid "face;auth;login;biometric;"
+msgstr "얼굴;얼굴 인식;잠금 해제;인증;로그인;생체 인식;"
+
+msgid "Enroll and manage faces, test face authentication, and adjust every Parch Hello setting."
+msgstr "얼굴을 등록 및 관리하고, 얼굴 인증을 테스트하고, 모든 Parch Hello 설정을 조정합니다."
+
+msgid "Facial authentication"
+msgstr "얼굴 인증"
+
+msgid "Parch Hello Settings"
+msgstr "Parch Hello 설정"

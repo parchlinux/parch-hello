@@ -1,0 +1,7 @@
+Name: Parch Hello Face Authentication (Simultaneous)
+Default: no
+Conflicts: parch-hello
+Priority: 801
+Auth-Type: Primary
+Auth:
+        [success=end default=ignore]    pam_parch-hello.so simultaneous
